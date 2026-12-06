@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Bot-generated output
+trades.csv
+daily_pnl.csv
+backtest_results.png
+
+# OS
+.DS_Store
+Thumbs.db
